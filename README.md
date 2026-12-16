@@ -53,6 +53,10 @@ Issues and pull requests are welcome. If you'd like to contributing to Tango, st
 2. [Contributor setup](https://tangowebframework.dev/contributors/setup)
 3. [Releasing packages](https://tangowebframework.dev/contributors/releasing)
 
+## Support Tango
+
+If Tango helped you ship an API, [here’s how to say thanks](https://dumplingtechnologies.com/support). 🥟
+
 ## License
 
 MIT

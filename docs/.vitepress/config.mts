@@ -202,7 +202,8 @@ export default defineConfig({
         socialLinks: [{ icon: 'github', link: 'https://github.com/danceroutine/tango' }],
 
         footer: {
-            message: 'Released under the MIT License.',
+            message:
+                'Released under the MIT License · <a href="https://dumplingtechnologies.com/support">Support Tango</a>',
             copyright: 'Copyright © 2025 Pedro Del Moral Lopez',
         },
 
